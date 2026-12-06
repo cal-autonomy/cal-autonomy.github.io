@@ -86,6 +86,8 @@ The world's agricultural system faces significant challenges in closing the gap 
 In this project, we envisioned an intelligent agricultural management system based on deep reinforcement learning (RL) and crop simulations (e.g., DSSAT), which can improve crop yields while reducing the use of resources such as fertilizer and irrigation water compared to expert-suggested management practices.
 We also leveraged imitation learning (IL) to train practically implementable management policies that use only state information that is easily accessible in the real world.
 
+{% include figure.html image="images/research/crop-management.png" caption="Intelligent crop management framework" width="90%" %}
+
 **Relevant publications**
 
 1. J. Wu, Z. Lai, S. Chen, R. Tao, P. Zhao, and N. Hovakimyan. "The new agronomists: Language models are experts in crop management." *IEEE/CVF CVPR Workshops*, pp. 5346–5356, 2024.
