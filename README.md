@@ -1,4 +1,4 @@
-Visit **[cal-robotics.github.io](https://cal-robotics.github.io)** 🚀
+Visit **[cal-autonomy.github.io](https://cal-autonomy.github.io)** 🚀
 
 # Controls and Autonomy Lab (CAL) website
 
