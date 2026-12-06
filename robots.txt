@@ -1,1 +1,1 @@
-Sitemap: https://cal-robotics.github.io/sitemap.xml
+Sitemap: https://cal-autonomy.github.io/sitemap.xml
