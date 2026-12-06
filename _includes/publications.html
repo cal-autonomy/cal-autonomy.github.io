@@ -1,0 +1,20 @@
+{% comment %}
+  Publication list. Edit _data/publications.yaml.
+{% endcomment %}
+{% for group in site.data.publications %}
+  <h2 id="{{ group.section | slugify }}">{{ group.section }}</h2>
+  <ol class="pub-list" reversed>
+    {% for p in group.items %}
+      <li>
+        <span class="pub-text">{{ p.text | markdownify | remove: "<p>" | remove: "</p>" }}</span>
+        {% if p.links %}
+          <span class="pub-links">
+            {% for l in p.links %}
+              <a href="{{ l.url }}" class="pub-link">{{ l.type }}</a>
+            {% endfor %}
+          </span>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+{% endfor %}

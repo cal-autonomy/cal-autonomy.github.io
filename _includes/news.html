@@ -1,0 +1,17 @@
+{% comment %}
+  Lab news list. Edit _data/news.yaml (newest first).
+  Usage: {% include news.html limit=6 %}
+{% endcomment %}
+{% assign items = site.data.news %}
+{% if include.limit %}
+  {% assign items = items | slice: 0, include.limit %}
+{% endif %}
+<ul class="news-list">
+  {% for item in items %}
+    {% assign d = item.date | append: "-01" %}
+    <li>
+      <span class="news-date">{{ d | date: "%b %Y" }}</span>
+      <span class="news-text">{{ item.text | markdownify | remove: "<p>" | remove: "</p>" }}</span>
+    </li>
+  {% endfor %}
+</ul>
