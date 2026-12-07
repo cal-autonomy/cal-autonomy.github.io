@@ -7,8 +7,6 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
-{% include figure.html image="images/team/group/group-dinner-2026-04.jpg" caption="CAL group dinner, April 2026" width="100%" %}
-
 {% include section.html %}
 
 ## Principal Investigator
@@ -34,6 +32,7 @@ nav:
 {% capture content %}
 
 {% include figure.html image="images/team/group/group-dinner-2026-12.jpg" caption="Group dinner, December 2026" %}
+{% include figure.html image="images/team/group/group-dinner-2026-04.jpg" caption="Group dinner, April 2026" %}
 
 {% endcapture %}
 
