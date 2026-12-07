@@ -1,6 +1,7 @@
 ---
 name: Md Zahid Hossain
 image: images/team/md-zahid-hossain.jpg
+order: 5
 role: phd
 description: Ph.D. Student (since 2026)
 links:

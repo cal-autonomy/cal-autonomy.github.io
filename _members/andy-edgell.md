@@ -1,6 +1,7 @@
 ---
 name: Andy Edgell
 image: images/team/andy-edgell.jpg
+order: 3
 role: phd
 description: Ph.D. Student (since 2024)
 links:

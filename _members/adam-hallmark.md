@@ -1,6 +1,7 @@
 ---
 name: Adam Hallmark
 image: images/team/adam-hallmark.jpg
+order: 1
 role: phd
 description: Ph.D. Student (since 2024)
 links:

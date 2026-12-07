@@ -4,6 +4,9 @@
   | default: emptyarray
   | data_filter: include.filter
 %}
+{% if include.data == "members" %}
+  {% assign data = data | sort: "order", "last" %}
+{% endif %}
 
 {% assign years = data
   | group_by_exp: "d", "d.date | date: '%Y'"

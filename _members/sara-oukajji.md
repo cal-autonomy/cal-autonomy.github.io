@@ -1,6 +1,7 @@
 ---
 name: Sara Oukajji
 image: images/team/sara-oukajji.jpg
+order: 6
 role: undergrad
 description: Undergraduate, Mechanical Engineering
 links:

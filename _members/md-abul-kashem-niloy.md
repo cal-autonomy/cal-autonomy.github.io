@@ -1,6 +1,7 @@
 ---
 name: Md Abul Kashem Niloy
 image: images/team/md-abul-kashem-niloy.jpg
+order: 2
 role: phd
 description: Ph.D. Student (since 2024)
 links:

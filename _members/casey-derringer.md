@@ -1,6 +1,7 @@
 ---
 name: Casey Derringer
 image: images/team/casey-derringer.jpg
+order: 1
 role: undergrad
 description: Undergraduate, Computer Science
 links:

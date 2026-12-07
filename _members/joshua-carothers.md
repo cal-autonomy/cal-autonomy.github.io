@@ -1,6 +1,7 @@
 ---
 name: Joshua Carothers
 image: images/team/joshua-carothers.jpg
+order: 3
 role: undergrad
 description: Undergraduate, Aerospace Engineering
 links:
