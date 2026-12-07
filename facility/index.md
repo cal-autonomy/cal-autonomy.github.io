@@ -1,7 +1,7 @@
 ---
 title: Facility
 nav:
-  order: 5
+  order: 6
   tooltip: Flight arena and platforms
 ---
 

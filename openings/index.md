@@ -1,7 +1,7 @@
 ---
 title: Openings
 nav:
-  order: 6
+  order: 7
   tooltip: Join the lab
 ---
 

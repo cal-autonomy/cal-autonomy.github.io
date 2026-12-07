@@ -1,8 +1,6 @@
 ---
 ---
 
-# Controls and Autonomy Lab
-
 The **Controls and Autonomy Lab (CAL)** at the University of Alabama conducts research on **control** and **autonomy** for **aerospace systems** and **aerial robotics**.
 We develop and experimentally validate control and decision-making algorithms that ensure the safe, robust, and efficient operation of autonomous aerospace and robotic systems in dynamic and uncertain environments.
 We leverage **machine learning** as a tool to enhance adaptability and performance, while retaining rigorous safety and stability guarantees.

@@ -1,7 +1,7 @@
 ---
 title: Resources
 nav:
-  order: 7
+  order: 8
   tooltip: Learning resources for students
 ---
 
