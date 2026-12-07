@@ -1,6 +1,6 @@
 # Controls and Autonomy Lab (CAL) website
 
-Live site: **https://cal-robotics.github.io**
+Live site: **https://cal-autonomy.github.io**
 
 Built with the [Lab Website Template](https://github.com/greenelab/lab-website-template) (Jekyll) and hosted on GitHub Pages.
 Every push to `main` rebuilds the site automatically (about 2–3 minutes); see the **Actions** tab.
@@ -42,4 +42,4 @@ links:
 
 ## Custom domain (optional)
 
-Buy a domain, add a `CNAME` record pointing to `cal-robotics.github.io`, then set it under **Settings → Pages → Custom domain**.
+Buy a domain, add a `CNAME` record pointing to `cal-autonomy.github.io`, then set it under **Settings → Pages → Custom domain**.
