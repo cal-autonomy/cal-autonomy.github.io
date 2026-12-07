@@ -1,4 +1,6 @@
 # Newest first. date: YYYY-MM. text: Markdown.
+- date: 2026-10
+  text: Our paper on [robust adaptive MPC in the presence of nonlinear time-varying uncertainties](https://www.sciencedirect.com/science/article/abs/pii/S0005109826003262) has been published in *Automatica*.
 - date: 2026-08
   text: Dr. Zhao organized a [workshop on Control of Autonomous Systems](https://boranzhao.github.io/events/ccta2026-autonomy-workshop/index.html) at CCTA 2026 in Vancouver, Canada.
 - date: 2026-08

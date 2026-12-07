@@ -38,3 +38,11 @@ Flight experiments and demonstrations from our published work. See [Publications
 {% include video.html id="IozpM7Onp6I" caption="Safe and efficient RL using disturbance-observer-based control barrier functions (L4DC 2023)" %}
 {% include video.html id="dDAfr9qkmmg" caption="Socially aware motion planning for a flying robot with MPPI control (ICRA Workshop 2019)" %}
 </div>
+
+{% include section.html %}
+
+## Aerial Robotics Applications
+
+<div class="video-grid" markdown="0">
+{% include video.html id="0_faHnQeDnI" caption="Aerial spraying drone for building maintenance" %}
+</div>

@@ -15,7 +15,8 @@ CAL is equipped with:
 - research quadrotors of several sizes, including 2 ANT-X drones and 1 ROG-X drone
 - a 2-DOF drone testbed from ANT-X
 - a custom-built lift+cruise eVTOL prototype
-- NASA's Generic Urban Air Mobility (GUAM) simulation model for high-fidelity eVTOL simulation
+- an aerial spraying drone for building maintenance
+- an AI workstation (24-core AMD Threadripper CPU, NVIDIA RTX 5090 GPU, 128 GB RAM) for training learning-based controllers and running large-scale simulations
 {:.left}
 
 {% capture content %}
@@ -23,6 +24,7 @@ CAL is equipped with:
 {% include figure.html image="images/facility/drone-platforms.jpg" caption="Drone platforms in CAL" %}
 {% include figure.html image="images/facility/2dof-platform.jpg" caption="2-DOF drone platform" %}
 {% include figure.html image="images/facility/vtol.jpg" caption="Custom-built VTOL UAV" %}
+{% include figure.html image="images/facility/spraying-drone.jpg" caption="Aerial spraying drone for building maintenance" %}
 
 {% endcapture %}
 
