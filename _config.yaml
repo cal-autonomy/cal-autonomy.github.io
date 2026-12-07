@@ -62,10 +62,14 @@ sass:
 include:
   - _styles
   - _scripts
+  - .nojekyll
 
 # force jekyll to exclude certain files/folders
 exclude:
   - README.md
+  - images/team/README.md
+  - images/facility/README.md
+  - images/research/README.md
   - LICENSE.md
   - CITATION.cff
 
