@@ -11,11 +11,11 @@ nav:
 
 CAL is equipped with:
 
-- a flight arena with an OptiTrack motion capture system
-- 2 ANT-X drones
-- 1 ROG-X drone
-- 1 2-DOF drone platform from ANT-X
-- 1 custom-built VTOL aircraft
+- an indoor flight arena (6.2 m × 5.7 m × 3 m) with an eight-camera OptiTrack PrimeX 22 motion-capture system
+- research quadrotors of several sizes, including 2 ANT-X drones and 1 ROG-X drone
+- a 2-DOF drone testbed from ANT-X
+- a custom-built lift+cruise eVTOL prototype
+- NASA's Generic Urban Air Mobility (GUAM) simulation model for high-fidelity eVTOL simulation
 {:.left}
 
 {% capture content %}

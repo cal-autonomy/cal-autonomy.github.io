@@ -14,4 +14,4 @@ Dr. Pan Zhao is an Assistant Professor in the Department of Aerospace Engineerin
 He received his Ph.D. in Mechanical Engineering from the University of British Columbia in 2018, and his M.Eng. and B.Eng. degrees from Beihang University in 2012 and 2009, respectively.
 Prior to joining the University of Alabama, he was a Postdoctoral Researcher at the University of Illinois Urbana-Champaign from 2018 to 2023.
 He is a recipient of the NSF CAREER Award (2026).
-His research focuses on control and autonomy for aerospace systems and aerial robotics, leveraging machine learning as a tool while retaining rigorous safety and stability guarantees.
+His research focuses on certifiable control, learning, and autonomy for aerospace and robotic systems under uncertainty, using machine learning to scale formal safety and performance guarantees rather than replace them.

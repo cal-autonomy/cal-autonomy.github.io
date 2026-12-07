@@ -69,3 +69,86 @@
 .left {
   text-align: left;
 }
+
+// Research overview cards
+.thrusts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 30px 0 14px;
+}
+@media (max-width: 800px) {
+  .thrusts {
+    grid-template-columns: 1fr;
+  }
+}
+.thrust,
+.thrust-band {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  text-align: left;
+  text-decoration: none;
+  color: var(--text);
+  border: 1px solid var(--light-gray);
+  border-top: 6px solid var(--c);
+  background: var(--bg);
+  transition: transform 0.15s;
+}
+.thrust:hover,
+.thrust-band:hover {
+  transform: translateY(-2px);
+}
+.t1 { --c: #2563a8; --bg: rgba(37, 99, 168, 0.07); }
+.t2 { --c: #0f8b7a; --bg: rgba(15, 139, 122, 0.07); }
+.t3 { --c: #c2621a; --bg: rgba(194, 98, 26, 0.07); }
+.thrust-band {
+  --c: #9e1b32;
+  --bg: rgba(158, 27, 50, 0.06);
+  border-top-width: 1px;
+  border-left: 6px solid var(--c);
+  margin-bottom: 20px;
+}
+.thrust-tag {
+  font-size: 0.8em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--c);
+}
+.thrust-title {
+  font-weight: 600;
+  font-size: 1.05em;
+}
+.thrust-text {
+  font-size: 0.9em;
+  opacity: 0.85;
+}
+
+// Light header and footer (no dark image banner)
+header.background:before,
+footer.background:before {
+  display: none;
+}
+header.background {
+  background: var(--background);
+  border-bottom: 3px solid var(--primary);
+}
+footer.background {
+  background: var(--background-alt);
+  border-top: 1px solid var(--light-gray);
+}
+
+// Alumni text list
+.alumni-list {
+  list-style: none;
+  padding-left: 0;
+  text-align: left;
+  max-width: 600px;
+  margin: 20px auto;
+}
+.alumni-list li {
+  padding: 4px 0;
+}

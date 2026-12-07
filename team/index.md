@@ -29,4 +29,9 @@ nav:
 
 ## Alumni
 
-{% include list.html data="members" component="portrait" filter="group == 'alum'" style="small" %}
+{% assign alumni = site.members | where: "group", "alum" %}
+<ul class="alumni-list">
+  {% for m in alumni %}
+    <li><strong>{{ m.name }}</strong>, {{ m.description }}</li>
+  {% endfor %}
+</ul>

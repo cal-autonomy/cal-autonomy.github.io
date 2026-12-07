@@ -5,7 +5,7 @@
   <div class="video-frame">
     <iframe
       src="https://www.youtube-nocookie.com/embed/{{ include.id }}"
-      title="{{ include.caption | default: 'video' | xml_escape }}"
+      title="{{ include.caption | default: 'video' | strip_html | xml_escape }}"
       loading="lazy"
       allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
       allowfullscreen
