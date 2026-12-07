@@ -1,8 +1,5 @@
 ---
 title: Resources
-nav:
-  order: 8
-  tooltip: Learning resources for students
 ---
 
 # {% include icon.html icon="fa-solid fa-book-open" %}Resources

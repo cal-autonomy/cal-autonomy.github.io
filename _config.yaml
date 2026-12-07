@@ -1,6 +1,7 @@
 # site properties and page defaults
 title: Controls and Autonomy Lab
 subtitle: CAL
+show-subtitle: false
 description: The Controls and Autonomy Lab (CAL) develops safe, robust, and efficient control and decision-making algorithms for autonomous aerospace systems and aerial robots.
 header: images/background.jpg
 footer: images/background.jpg

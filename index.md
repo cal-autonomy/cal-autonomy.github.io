@@ -28,16 +28,6 @@ We are also interested in designing and developing aerial robot systems for appl
   flip=true
 %}
 
-{% capture content %}
-
-{% include figure.html image="images/home/delivery-drone.jpg" caption="Autonomous delivery drones" %}
-{% include figure.html image="images/home/air-taxi.jpg" caption="Urban air mobility" %}
-{% include figure.html image="images/home/spacecraft.jpg" caption="Space exploration" %}
-
-{% endcapture %}
-
-{% include grid.html style="square" content=content %}
-
 {% include section.html %}
 
 ## Latest News
