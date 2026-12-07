@@ -1,3 +1,5 @@
+Visit **[cal-autonomy.github.io](https://cal-autonomy.github.io)** 🚀
+
 # Controls and Autonomy Lab (CAL) website
 
 Live site: **https://cal-autonomy.github.io**
