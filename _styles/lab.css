@@ -193,4 +193,8 @@ header[data-big] {
   padding-bottom: 40px !important;
 }
 
+h2.pub-heading:first-of-type {
+  margin-top: 0;
+}
+
 /*# sourceMappingURL=lab.css.map */
