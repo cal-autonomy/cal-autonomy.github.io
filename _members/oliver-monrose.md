@@ -1,7 +1,7 @@
 ---
 name: Oliver Monrose
 image: images/team/oliver-monrose.jpg
-order: 5
+order: 4
 role: undergrad
 description: Undergraduate, Aerospace Engineering
 links:

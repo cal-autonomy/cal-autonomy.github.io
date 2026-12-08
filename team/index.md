@@ -33,6 +33,7 @@ nav:
 
 {% include figure.html image="images/team/group/group-dinner-2026-12.jpg" caption="Group dinner, December 2026" %}
 {% include figure.html image="images/team/group/group-dinner-2026-04.jpg" caption="Group dinner, April 2026" %}
+{% include figure.html image="images/team/group/outreach-mathcounts-2026-02.jpg" caption="Drone demo at a MATHCOUNTS STEM outreach event, February 2026" %}
 
 {% endcapture %}
 

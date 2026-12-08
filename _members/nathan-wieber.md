@@ -1,7 +1,7 @@
 ---
 name: Nathan Wieber
 image: images/team/nathan-wieber.jpg
-order: 4
+order: 3
 role: undergrad
 description: Undergraduate, Aerospace Engineering
 links:

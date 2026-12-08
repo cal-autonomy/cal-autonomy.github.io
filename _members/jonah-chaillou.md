@@ -1,7 +1,7 @@
 ---
 name: Jonah Chaillou
 image: images/team/jonah-chaillou.jpg
-order: 2
+order: 5
 role: undergrad
 description: Undergraduate, Aerospace Engineering
 links:
