@@ -174,3 +174,8 @@ header[data-big] {
   padding-top: 40px !important;
   padding-bottom: 40px !important;
 }
+
+// Remove the extra gap above the first publication heading
+h2.pub-heading:first-of-type {
+  margin-top: 0;
+}

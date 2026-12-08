@@ -2,7 +2,7 @@
   Publication list. Edit _data/publications.yaml.
 {% endcomment %}
 {% for group in site.data.publications %}
-  <h2 id="{{ group.section | slugify }}">{{ group.section }}</h2>
+  <h2 class="pub-heading" id="{{ group.section | slugify }}">{{ group.section }}</h2>
   <ol class="pub-list" reversed>
     {% for p in group.items %}
       <li>

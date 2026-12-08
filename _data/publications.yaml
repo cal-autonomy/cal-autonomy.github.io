@@ -1,73 +1,73 @@
 # Add new papers at the top of the right section. text: Markdown. links: optional buttons.
 - section: Preprints
   items:
-  - text: A. Hallmark and **P. Zhao**. "Improving INDI for input nonaffine systems via learning-based nonlinear control allocation." arXiv:2604.06337, 2026.
+  - text: A. Hallmark† and P. Zhao. "Improving INDI for input nonaffine systems via learning-based nonlinear control allocation." arXiv:2604.06337, 2026.
     links:
     - type: arXiv
       url: https://arxiv.org/abs/2604.06337
-  - text: V. Sharma, **P. Zhao**, and N. Hovakimyan. "Learning tube-certified control using robust contraction metrics." 2023.
+  - text: V. Sharma†, P. Zhao, and N. Hovakimyan. "Learning tube-certified control using robust contraction metrics." 2023.
     links:
     - type: arXiv
       url: https://arxiv.org/abs/2309.07443
 - section: Journal Papers
   items:
-  - text: O. Akinniyi, Y. Chen, J. Reed, **P. Zhao**, D. Martelli, and Q. Zhang. "Plantarflexor activation and muscle architectural responses during reactive stepping under waist-pull perturbations." *ASME Journal of Biomechanical Engineering*, accepted, 2026.
-  - text: 'S. Akinniyi, Y. Chen, **P. Zhao**, D. Martelli, and Q. Zhang. "A modular cable-driven pelvic robot for rehabilitation training: Design, adaptive control, and preliminary biomechanical characterization." *IEEE/ASME Transactions on Mechatronics*, accepted, 2026.'
-  - text: 'M. Niloy, A. Hallmark, Y. Cheng, and **P. Zhao**. "Neural-NPV control: Learning parameter-dependent controllers and Lyapunov functions." *IEEE Control Systems Letters*, 10: 2305–2310, 2026.'
+  - text: O. Akinniyi, Y. Chen, J. Reed, P. Zhao, D. Martelli, and Q. Zhang. "Plantarflexor activation and muscle architectural responses during reactive stepping under waist-pull perturbations." *ASME Journal of Biomechanical Engineering*, accepted, 2026.
+  - text: 'S. Akinniyi, Y. Chen, P. Zhao, D. Martelli, and Q. Zhang. "A modular cable-driven pelvic robot for rehabilitation training: Design, adaptive control, and preliminary biomechanical characterization." *IEEE/ASME Transactions on Mechatronics*, accepted, 2026.'
+  - text: 'M. A. K. Niloy†, A. Hallmark†, Y. Cheng†, and P. Zhao. "Neural-NPV control: Learning parameter-dependent controllers and Lyapunov functions." *IEEE Control Systems Letters*, 10: 2305–2310, 2026.'
     links:
     - type: Paper
       url: https://ieeexplore.ieee.org/document/11609478
     - type: Video
       url: https://youtu.be/zPe7HVBc5_I
-  - text: 'R. Tao, **P. Zhao**, I. Kolmanovsky, and N. Hovakimyan. "Robust adaptive MPC in the presence of nonlinear time-varying uncertainties: An uncertainty compensation approach." *Automatica*, 192: 113142, 2026.'
+  - text: 'R. Tao†, P. Zhao, I. Kolmanovsky, and N. Hovakimyan. "Robust adaptive MPC in the presence of nonlinear time-varying uncertainties: An uncertainty compensation approach." *Automatica*, 192: 113142, 2026.'
     links:
     - type: Paper
       url: https://www.sciencedirect.com/science/article/abs/pii/S0005109826003262
-  - text: '**P. Zhao**. "Parameter-dependent control Lyapunov functions for stabilizing nonlinear parameter-varying systems." *IEEE Control Systems Letters*, 9: 360–365, 2025.'
+  - text: 'P. Zhao. "Parameter-dependent control Lyapunov functions for stabilizing nonlinear parameter-varying systems." *IEEE Control Systems Letters*, 9: 360–365, 2025.'
     links:
     - type: Paper
       url: https://ieeexplore.ieee.org/document/11007551
-  - text: 'Z. Wu, S. Cheng, **P. Zhao**, A. Gahlawat, K. A. Ackerman, A. Lakshmanan, C. Yang, J. Yu, and N. Hovakimyan. "L1Quad: L1 adaptive augmentation of geometric control for agile quadrotors with performance guarantees." *IEEE Transactions on Control Systems Technology*, 33(2): 597–612, 2025.'
+  - text: 'Z. Wu, S. Cheng, P. Zhao, A. Gahlawat, K. A. Ackerman, A. Lakshmanan, C. Yang, J. Yu, and N. Hovakimyan. "L1Quad: L1 adaptive augmentation of geometric control for agile quadrotors with performance guarantees." *IEEE Transactions on Control Systems Technology*, 33(2): 597–612, 2025.'
     links:
     - type: Paper
       url: https://ieeexplore.ieee.org/abstract/document/10820973
     - type: Video
       url: https://youtu.be/18-2OqTRJ50
-  - text: '**P. Zhao**, Z. Guo, Y. Cheng, A. Gahlawat, H. Kang, and N. Hovakimyan. "Guaranteed nonlinear tracking under learned dynamics with contraction metrics and disturbance estimation." *Robotics*, 13(7): 99, 2024.'
+  - text: 'P. Zhao, Z. Guo, Y. Cheng†, A. Gahlawat, H. Kang, and N. Hovakimyan. "Guaranteed nonlinear tracking under learned dynamics with contraction metrics and disturbance estimation." *Robotics*, 13(7): 99, 2024.'
     links:
     - type: Paper
       url: https://www.mdpi.com/2218-6581/13/7/99
-  - text: '**P. Zhao**, S. Snyder, N. Hovakimyan, and C. Cao. "Robust adaptive control of linear parameter-varying systems with unmatched uncertainties." *Journal of Guidance, Control, and Dynamics*, 47(10): 2085–2102, 2024.'
+  - text: 'P. Zhao, S. Snyder†, N. Hovakimyan, and C. Cao. "Robust adaptive control of linear parameter-varying systems with unmatched uncertainties." *Journal of Guidance, Control, and Dynamics*, 47(10): 2085–2102, 2024.'
     links:
     - type: Paper
       url: https://arc.aiaa.org/doi/full/10.2514/1.G007974
     - type: Code
       url: https://github.com/boranzhao/ra-lpv
-  - text: '**P. Zhao**, I. Kolmanovsky, and N. Hovakimyan. "Integrated adaptive control and reference governors for constrained systems with state-dependent uncertainties." *IEEE Transactions on Automatic Control*, 69(5): 3158–3173, 2024.'
+  - text: 'P. Zhao, I. Kolmanovsky, and N. Hovakimyan. "Integrated adaptive control and reference governors for constrained systems with state-dependent uncertainties." *IEEE Transactions on Automatic Control*, 69(5): 3158–3173, 2024.'
     links:
     - type: Paper
       url: https://ieeexplore.ieee.org/document/10342778
     - type: Video
       url: https://youtu.be/qkLOvj2YNpQ
-  - text: '**P. Zhao**, R. Ghabcheloo, Y. Cheng, H. Abdi, and N. Hovakimyan. "Convex synthesis of control barrier functions under input constraints." *IEEE Control Systems Letters*, 7: 3102–3107, 2023.'
+  - text: 'P. Zhao, R. Ghabcheloo, Y. Cheng†, H. Abdi, and N. Hovakimyan. "Convex synthesis of control barrier functions under input constraints." *IEEE Control Systems Letters*, 7: 3102–3107, 2023.'
     links:
     - type: Paper
       url: https://ieeexplore.ieee.org/document/10176323
     - type: Code
       url: https://github.com/boranzhao/cbf-sos
-  - text: 'S. Snyder, **P. Zhao**†, and N. Hovakimyan. "L1 adaptive control with switched reference models: Application to Learn-to-Fly." *Journal of Guidance, Control, and Dynamics*, 45(12): 2229–2242, 2022.'
+  - text: 'S. Snyder†, P. Zhao, and N. Hovakimyan. "L1 adaptive control with switched reference models: Application to Learn-to-Fly." *Journal of Guidance, Control, and Dynamics*, 45(12): 2229–2242, 2022.'
     links:
     - type: Paper
       url: https://arc.aiaa.org/doi/10.2514/1.G006305
     - type: Video
       url: https://www.youtube.com/watch?v=y6O1mwzHdOE
-  - text: 'Y. Cheng\*, **P. Zhao**\*, F. Wang, D. J. Block, and N. Hovakimyan. "Improving the robustness of reinforcement learning policies with L1 adaptive control." *IEEE Robotics and Automation Letters*, 7(3): 6574–6581, 2022.'
+  - text: 'Y. Cheng†, P. Zhao, F. Wang, D. J. Block, and N. Hovakimyan. "Improving the robustness of reinforcement learning policies with L1 adaptive control." *IEEE Robotics and Automation Letters*, 7(3): 6574–6581, 2022.'
     links:
     - type: Paper
       url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9761728
     - type: Video
       url: https://youtu.be/YQTeHPXmLGM
-  - text: '**P. Zhao**, A. Lakshmanan, K. Ackerman, A. Gahlawat, M. Pavone, and N. Hovakimyan. "Tube-certified trajectory tracking for nonlinear systems with robust control contraction metrics." *IEEE Robotics and Automation Letters*, 7(2): 5528–5535, 2022.'
+  - text: 'P. Zhao, A. Lakshmanan, K. Ackerman, A. Gahlawat, M. Pavone, and N. Hovakimyan. "Tube-certified trajectory tracking for nonlinear systems with robust control contraction metrics." *IEEE Robotics and Automation Letters*, 7(2): 5528–5535, 2022.'
     links:
     - type: Paper
       url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9720168
@@ -77,167 +77,167 @@
       url: https://youtu.be/mrN5iQo7NxE
     - type: Code
       url: https://github.com/boranzhao/robust_ccm_tube
-  - text: '**P. Zhao**, Z. Guo, and N. Hovakimyan. "Robust nonlinear tracking control with exponential convergence using contraction metrics and disturbance estimation." *Sensors*, 22(13): 4743, 2022.'
+  - text: 'P. Zhao, Z. Guo, and N. Hovakimyan. "Robust nonlinear tracking control with exponential convergence using contraction metrics and disturbance estimation." *Sensors*, 22(13): 4743, 2022.'
     links:
     - type: Paper
       url: https://www.mdpi.com/1424-8220/22/13/4743
-  - text: 'S. Snyder, **P. Zhao**, and N. Hovakimyan. "Adaptive control for linear parameter-varying systems with application to a VTOL aircraft." *Aerospace Science and Technology*, 112: 106621, 2021.'
+  - text: 'S. Snyder†, P. Zhao, and N. Hovakimyan. "Adaptive control for linear parameter-varying systems with application to a VTOL aircraft." *Aerospace Science and Technology*, 112: 106621, 2021.'
     links:
     - type: Paper
       url: https://www.sciencedirect.com/science/article/pii/S1270963821001310
-  - text: 'Y. Mao, H. Jafarnejadsani, **P. Zhao**, E. Akyol, and N. Hovakimyan. "Novel stealthy attack and defense strategies for networked control systems." *IEEE Transactions on Automatic Control*, 65(9): 3847–3862, 2020.'
+  - text: 'Y. Mao, H. Jafarnejadsani, P. Zhao, E. Akyol, and N. Hovakimyan. "Novel stealthy attack and defense strategies for networked control systems." *IEEE Transactions on Automatic Control*, 65(9): 3847–3862, 2020.'
     links:
     - type: Paper
       url: https://ieeexplore.ieee.org/document/9099503
-  - text: 'A. Alizadegan, **P. Zhao**, R. Nagamune, and M. Chiao. "Experimental validation of a robust H∞ control method on miniaturized optical image stabilizer prototypes." *Journal of Dynamic Systems, Measurement, and Control*, 142(12): 124501, 2020.'
+  - text: 'A. Alizadegan, P. Zhao, R. Nagamune, and M. Chiao. "Experimental validation of a robust H∞ control method on miniaturized optical image stabilizer prototypes." *Journal of Dynamic Systems, Measurement, and Control*, 142(12): 124501, 2020.'
     links:
     - type: Paper
       url: https://doi.org/10.1115/1.4048033
-  - text: '**P. Zhao** and R. Nagamune. "Switching linear parameter-varying control with improved local performance and optimized switching surfaces." *International Journal of Robust and Nonlinear Control*, 28: 3403–3421, 2018.'
+  - text: 'P. Zhao and R. Nagamune. "Switching linear parameter-varying control with improved local performance and optimized switching surfaces." *International Journal of Robust and Nonlinear Control*, 28: 3403–3421, 2018.'
     links:
     - type: Paper
       url: https://onlinelibrary.wiley.com/doi/abs/10.1002/rnc.4088
-  - text: '**P. Zhao** and R. Nagamune. "Multiple parameter-dependent robust control of miniaturized optical image stabilizers." *Control Engineering Practice*, 76: 1–11, 2018.'
+  - text: 'P. Zhao and R. Nagamune. "Multiple parameter-dependent robust control of miniaturized optical image stabilizers." *Control Engineering Practice*, 76: 1–11, 2018.'
     links:
     - type: Paper
       url: https://www.sciencedirect.com/science/article/abs/pii/S096706611830056X
-  - text: 'A. Alizadegan, **P. Zhao**, R. Nagamune, and M. Chiao. "Robust H∞ control of miniaturized optical image stabilizers against product variabilities." *Control Engineering Practice*, 80: 70–82, 2018.'
+  - text: 'A. Alizadegan, P. Zhao, R. Nagamune, and M. Chiao. "Robust H∞ control of miniaturized optical image stabilizers against product variabilities." *Control Engineering Practice*, 80: 70–82, 2018.'
     links:
     - type: Paper
       url: https://www.sciencedirect.com/science/article/abs/pii/S0967066118303976
-  - text: '**P. Zhao** and R. Nagamune. "Switching LPV controller design under uncertain scheduling parameters." *Automatica*, 76: 243–250, 2017.'
+  - text: 'P. Zhao and R. Nagamune. "Switching LPV controller design under uncertain scheduling parameters." *Automatica*, 76: 243–250, 2017.'
     links:
     - type: Paper
       url: https://www.sciencedirect.com/science/article/abs/pii/S0005109816304307
-  - text: 'X. Wang, S. Wang, and **P. Zhao**. "Adaptive fuzzy torque control of passive torque servo systems based on small gain theorem and input-to-state stability." *Chinese Journal of Aeronautics*, 25(6): 906–916, 2012.'
+  - text: 'X. Wang, S. Wang, and P. Zhao. "Adaptive fuzzy torque control of passive torque servo systems based on small gain theorem and input-to-state stability." *Chinese Journal of Aeronautics*, 25(6): 906–916, 2012.'
     links:
     - type: Paper
       url: https://www.sciencedirect.com/science/article/pii/S1000936111604615
 - section: Book Chapter
   items:
-  - text: K. Yuan, A. Alizadegan, **P. Zhao**, R. Nagamune, J. Chu, S. Park, and M. Chiao. "Design, fabrication, and robust control of miniaturized optical image stabilizers." *Advanced Mechatronics and MEMS Devices II*, 2017.
+  - text: K. Yuan, A. Alizadegan, P. Zhao, R. Nagamune, J. Chu, S. Park, and M. Chiao. "Design, fabrication, and robust control of miniaturized optical image stabilizers." *Advanced Mechatronics and MEMS Devices II*, 2017.
     links:
     - type: Paper
       url: https://doi.org/10.1007/978-3-319-32180-6_28
 - section: Conference Papers
   items:
-  - text: V. Sharma, **P. Zhao**, and N. Hovakimyan. "Simultaneous feasibility enforcement and tracking of diffusion-generated trajectories via iterative LQR." *IEEE Conference on Decision and Control (CDC)*, 2026, to appear.
-  - text: '**P. Zhao**, A. Hallmark, and J. D. Larson. "Constrained control of lift-plus-cruise VTOL aircraft using reference governors." *AIAA SciTech 2025 Forum*, p. 0934, 2025.'
+  - text: V. Sharma†, P. Zhao, and N. Hovakimyan. "Simultaneous feasibility enforcement and tracking of diffusion-generated trajectories via iterative LQR." *IEEE Conference on Decision and Control (CDC)*, 2026, to appear.
+  - text: P. Zhao, A. Hallmark†, and J. D. Larson. "Constrained control of lift-plus-cruise VTOL aircraft using reference governors." *AIAA SciTech 2025 Forum*, p. 0934, 2025.
     links:
     - type: Paper
       url: https://arc.aiaa.org/doi/10.2514/6.2025-0934
-  - text: 'J. Wu, Z. Lai, S. Chen, R. Tao, **P. Zhao**, and N. Hovakimyan. "The new agronomists: Language models are experts in crop management." *IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops*, pp. 5346–5356, 2024.'
+  - text: 'J. Wu†, Z. Lai, S. Chen, R. Tao†, P. Zhao, and N. Hovakimyan. "The new agronomists: Language models are experts in crop management." *IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops*, pp. 5346–5356, 2024.'
     links:
     - type: Paper
       url: https://doi.org/10.1109/CVPRW63382.2024.00543
-  - text: 'H. Abdi, **P. Zhao**, N. Hovakimyan, and R. Ghabcheloo. "Model predictive control barrier functions (MPCBF): Guaranteed safety with reduced conservatism and shortened horizon." *American Control Conference (ACC)*, pp. 1652–1657, 2024.'
+  - text: 'H. Abdi, P. Zhao, N. Hovakimyan, and R. Ghabcheloo. "Model predictive control barrier functions (MPCBF): Guaranteed safety with reduced conservatism and shortened horizon." *American Control Conference (ACC)*, pp. 1652–1657, 2024.'
     links:
     - type: Paper
       url: https://doi.org/10.23919/ACC60939.2024.10644741
-  - text: R. Tao, **P. Zhao**, I. Kolmanovsky, and N. Hovakimyan. "Robust adaptive MPC using uncertainty compensation." *American Control Conference (ACC)*, pp. 1873–1878, 2024.
+  - text: R. Tao†, P. Zhao, I. Kolmanovsky, and N. Hovakimyan. "Robust adaptive MPC using uncertainty compensation." *American Control Conference (ACC)*, pp. 1873–1878, 2024.
     links:
     - type: Paper
       url: https://doi.org/10.23919/ACC60939.2024.10644611
     - type: arXiv
       url: https://arxiv.org/abs/2309.13743
-  - text: R. Tao, **P. Zhao**, J. Wu, N. F. Martin, M. T. Harrison, C. Ferreira, Z. Kalantari, and N. Hovakimyan. "Optimizing crop management with reinforcement learning and imitation learning." *International Joint Conference on Artificial Intelligence (IJCAI)*, pp. 6228–6236, 2023.
+  - text: R. Tao†, P. Zhao, J. Wu†, N. F. Martin, M. T. Harrison, C. Ferreira, Z. Kalantari, and N. Hovakimyan. "Optimizing crop management with reinforcement learning and imitation learning." *International Joint Conference on Artificial Intelligence (IJCAI)*, pp. 6228–6236, 2023.
     links:
     - type: Paper
       url: https://doi.org/10.24963/ijcai.2023/691
-  - text: Y. Cheng\*, **P. Zhao**\*, and N. Hovakimyan. "Safe and efficient reinforcement learning using disturbance-observer-based control barrier functions." *Conference on Learning for Dynamics and Control (L4DC)*, 2023.
+  - text: Y. Cheng†, P. Zhao, and N. Hovakimyan. "Safe and efficient reinforcement learning using disturbance-observer-based control barrier functions." *Conference on Learning for Dynamics and Control (L4DC)*, 2023.
     links:
     - type: Paper
       url: https://proceedings.mlr.press/v211/cheng23a.html
     - type: Video
       url: https://youtu.be/IozpM7Onp6I
-  - text: 'L. Song, Y. Li, S. Cheng, **P. Zhao**, S. Mitra, and N. Hovakimyan. "Verification of L1 adaptive control using Verse library: A case study of quadrotors." *ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)*, pp. 245–246, 2023.'
+  - text: 'L. Song, Y. Li, S. Cheng, P. Zhao, S. Mitra, and N. Hovakimyan. "Verification of L1 adaptive control using Verse library: A case study of quadrotors." *ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)*, pp. 245–246, 2023.'
     links:
     - type: Paper
       url: https://doi.org/10.1145/3576841.3589618
-  - text: L. Song, **P. Zhao**, N. Wan, and N. Hovakimyan. "Safety embedded stochastic optimal control of networked multi-agent systems." *American Control Conference (ACC)*, pp. 2554–2559, 2023.
+  - text: L. Song, P. Zhao, N. Wan, and N. Hovakimyan. "Safety embedded stochastic optimal control of networked multi-agent systems." *American Control Conference (ACC)*, pp. 2554–2559, 2023.
     links:
     - type: Paper
       url: https://doi.org/10.23919/ACC55779.2023.10156150
-  - text: C. Aoun, **P. Zhao**, H. Almubarak, N. Hovakimyan, and E. Theodorou. "L1 adaptive control of constrained systems using barrier states." *AIAA SciTech Forum*, 2023.
+  - text: C. Aoun†, P. Zhao, H. Almubarak, N. Hovakimyan, and E. Theodorou. "L1 adaptive control of constrained systems using barrier states." *AIAA SciTech Forum*, 2023.
     links:
     - type: Paper
       url: https://doi.org/10.2514/6.2023-1051
-  - text: Z. Wu, C. Sheng, K. A. Ackerman, A. Gahlawat, A. Lakshmanan, **P. Zhao**, and N. Hovakimyan. "L1 adaptive augmentation for geometric tracking control of quadrotors." *IEEE International Conference on Robotics and Automation (ICRA)*, 2022.
+  - text: Z. Wu, C. Sheng, K. A. Ackerman, A. Gahlawat, A. Lakshmanan, P. Zhao, and N. Hovakimyan. "L1 adaptive augmentation for geometric tracking control of quadrotors." *IEEE International Conference on Robotics and Automation (ICRA)*, 2022.
     links:
     - type: Paper
       url: https://doi.org/10.1109/ICRA46639.2022.9811946
     - type: Video
       url: https://youtu.be/25Z7iAkZ5xw
-  - text: J. Wu\*, R. Tao\*, **P. Zhao**\*, N. Martin, and N. Hovakimyan. "Optimizing nitrogen management with deep reinforcement learning and crop simulations." *IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops*, 2022.
+  - text: J. Wu†, R. Tao†, P. Zhao, N. Martin, and N. Hovakimyan. "Optimizing nitrogen management with deep reinforcement learning and crop simulations." *IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops*, 2022.
     links:
     - type: Paper
       url: https://doi.org/10.1109/CVPRW56347.2022.00178
     - type: arXiv
       url: https://arxiv.org/pdf/2204.10394.pdf
-  - text: 'A. Gahlawat, **P. Zhao**, A. Patterson, N. Hovakimyan, and E. A. Theodorou. "L1-GP: L1 adaptive control with Bayesian learning." *Conference on Learning for Dynamics and Control (L4DC)*, 2020.'
+  - text: 'A. Gahlawat, P. Zhao, A. Patterson, N. Hovakimyan, and E. A. Theodorou. "L1-GP: L1 adaptive control with Bayesian learning." *Conference on Learning for Dynamics and Control (L4DC)*, 2020.'
     links:
     - type: Paper
       url: https://proceedings.mlr.press/v120/gahlawat20a.html
-  - text: '**P. Zhao**, Y. Mao, C. Tao, N. Hovakimyan, and X. Wang. "Adaptive robust quadratic programs using control Lyapunov and barrier functions." *IEEE Conference on Decision and Control (CDC)*, 2020.'
+  - text: P. Zhao, Y. Mao, C. Tao, N. Hovakimyan, and X. Wang. "Adaptive robust quadratic programs using control Lyapunov and barrier functions." *IEEE Conference on Decision and Control (CDC)*, 2020.
     links:
     - type: Paper
       url: https://doi.org/10.1109/CDC42340.2020.9303829
-  - text: 'S. Snyder, **P. Zhao**, and N. Hovakimyan. "L1 adaptive control for switching reference systems: Application to flight control." *IFAC Symposium on Nonlinear Control Systems (NOLCOS)*, 2019.'
+  - text: 'S. Snyder†, P. Zhao, and N. Hovakimyan. "L1 adaptive control for switching reference systems: Application to flight control." *IFAC Symposium on Nonlinear Control Systems (NOLCOS)*, 2019.'
     links:
     - type: Paper
       url: https://doi.org/10.1016/j.ifacol.2019.12.047
-  - text: Y. Mao, H. Jafarnejadsani, **P. Zhao**, E. Akyol, and N. Hovakimyan. "Detectability of intermittent zero-dynamics attack in networked control systems." *IEEE Conference on Decision and Control (CDC)*, 2019.
+  - text: Y. Mao, H. Jafarnejadsani, P. Zhao, E. Akyol, and N. Hovakimyan. "Detectability of intermittent zero-dynamics attack in networked control systems." *IEEE Conference on Decision and Control (CDC)*, 2019.
     links:
     - type: Paper
       url: https://doi.org/10.1109/CDC40024.2019.9029997
-  - text: '**P. Zhao** and R. Nagamune. "Switching LPV control of a floating offshore wind turbine on a semi-submersible platform." *IEEE International Symposium on Industrial Electronics*, 2019.'
+  - text: P. Zhao and R. Nagamune. "Switching LPV control of a floating offshore wind turbine on a semi-submersible platform." *IEEE International Symposium on Industrial Electronics*, 2019.
     links:
     - type: Paper
       url: https://doi.org/10.1109/ISIE.2019.8781153
-  - text: '**P. Zhao** and R. Nagamune. "Discrete-time state-feedback switching LPV control with separate Lyapunov functions for stability and local performance." *American Control Conference (ACC)*, 2018.'
+  - text: P. Zhao and R. Nagamune. "Discrete-time state-feedback switching LPV control with separate Lyapunov functions for stability and local performance." *American Control Conference (ACC)*, 2018.
     links:
     - type: Paper
       url: https://doi.org/10.23919/ACC.2018.8431377
-  - text: '**P. Zhao** and R. Nagamune. "Optimal switching surface design for switching LPV control and its application to air-fuel ratio control of an automotive engine." *IEEE Conference on Control Technology and Applications (CCTA)*, 2017.'
+  - text: P. Zhao and R. Nagamune. "Optimal switching surface design for switching LPV control and its application to air-fuel ratio control of an automotive engine." *IEEE Conference on Control Technology and Applications (CCTA)*, 2017.
     links:
     - type: Paper
       url: https://doi.org/10.1109/CCTA.2017.8062573
-  - text: A. Alizadegan, **P. Zhao**, R. Nagamune, and M. Chiao. "Modeling and robust control of miniaturized magnetically-actuated optical image stabilizers." *IEEE International Conference on Advanced Intelligent Mechatronics (AIM)*, 2016.
+  - text: A. Alizadegan, P. Zhao, R. Nagamune, and M. Chiao. "Modeling and robust control of miniaturized magnetically-actuated optical image stabilizers." *IEEE International Conference on Advanced Intelligent Mechatronics (AIM)*, 2016.
     links:
     - type: Paper
       url: https://doi.org/10.1109/AIM.2016.7576874
-  - text: '**P. Zhao** and R. Nagamune. "Optimal switching surface design for state-feedback switching LPV control." *American Control Conference (ACC)*, 2015.'
+  - text: P. Zhao and R. Nagamune. "Optimal switching surface design for state-feedback switching LPV control." *American Control Conference (ACC)*, 2015.
     links:
     - type: Paper
       url: https://doi.org/10.1109/ACC.2015.7170835
-  - text: '**P. Zhao**, A. Alizadegan, R. Nagamune, and M. Chiao. "Robust control of large-scale prototypes for miniaturized optical image stabilizers with product variations." *SICE Annual Conference*, 2015.'
+  - text: P. Zhao, A. Alizadegan, R. Nagamune, and M. Chiao. "Robust control of large-scale prototypes for miniaturized optical image stabilizers with product variations." *SICE Annual Conference*, 2015.
     links:
     - type: Paper
       url: https://doi.org/10.1109/SICE.2015.7285330
-  - text: '**P. Zhao**, S. Wang, X. Li, and B. Zhang. "A novel method of parameter identification of nonlinear electro-hydraulic servo systems." *International Conference on Fluid Power and Mechatronics*, 2011.'
+  - text: P. Zhao, S. Wang, X. Li, and B. Zhang. "A novel method of parameter identification of nonlinear electro-hydraulic servo systems." *International Conference on Fluid Power and Mechatronics*, 2011.
 - section: Workshop Papers and Extended Abstracts
   items:
-  - text: 'R. Tao, **P. Zhao**, J. Wu, N. F. Martin, M. T. Harrison, C. Ferreira, Z. Kalantari, and N. Hovakimyan. "Optimizing crop management with reinforcement learning and imitation learning: Extended abstract." *International Conference on Autonomous Agents and Multiagent Systems (AAMAS)*, 2023.'
-  - text: '**P. Zhao**, Z. Guo, Y. Cheng, and N. Hovakimyan. "Guaranteed nonlinear control with DNN-learned dynamics using robust contraction metrics and disturbance estimation." *AAAI Workshop on Trustworthy Autonomous Systems Engineering*, 2022.'
-  - text: 'Y. Cheng\*, **P. Zhao**\*, M. Gandhi, B. Li, E. Theodorou, and N. Hovakimyan. "L1-RL: Robustifying reinforcement learning policies with L1 adaptive control." *ICRA Workshop on Safe Robot Control with Learned Motion and Environment Models*, 2021.'
+  - text: 'R. Tao†, P. Zhao, J. Wu†, N. F. Martin, M. T. Harrison, C. Ferreira, Z. Kalantari, and N. Hovakimyan. "Optimizing crop management with reinforcement learning and imitation learning: Extended abstract." *International Conference on Autonomous Agents and Multiagent Systems (AAMAS)*, 2023.'
+  - text: P. Zhao, Z. Guo, Y. Cheng†, and N. Hovakimyan. "Guaranteed nonlinear control with DNN-learned dynamics using robust contraction metrics and disturbance estimation." *AAAI Workshop on Trustworthy Autonomous Systems Engineering*, 2022.
+  - text: 'Y. Cheng†, P. Zhao, M. Gandhi, B. Li, E. Theodorou, and N. Hovakimyan. "L1-RL: Robustifying reinforcement learning policies with L1 adaptive control." *ICRA Workshop on Safe Robot Control with Learned Motion and Environment Models*, 2021.'
     links:
     - type: arXiv
       url: https://arxiv.org/abs/2106.02249
-  - text: H.-J. Yoon, **P. Zhao**, C. Tao, C. Widdowson, R. Wang, N. Hovakimyan, and E. Theodorou. "Socially aware motion planning for a flying robot with model predictive path integral control." *ICRA Workshop on Algorithms and Architectures for Learning-in-the-Loop Systems in Autonomous Flight*, 2019.
+  - text: H.-J. Yoon, P. Zhao, C. Tao, C. Widdowson, R. Wang, N. Hovakimyan, and E. Theodorou. "Socially aware motion planning for a flying robot with model predictive path integral control." *ICRA Workshop on Algorithms and Architectures for Learning-in-the-Loop Systems in Autonomous Flight*, 2019.
     links:
     - type: Video
       url: https://youtu.be/dDAfr9qkmmg
 - section: Patents
   items:
-  - text: N. Hovakimyan, **P. Zhao**, N. Martin, R. Tao, and J. Wu. "Methods and systems for intelligent agricultural management." U.S. Patent 12,762,629 B2, granted Oct. 2026.
+  - text: N. Hovakimyan, P. Zhao, N. Martin, R. Tao†, and J. Wu†. "Methods and systems for intelligent agricultural management." U.S. Patent 12,762,629 B2, granted Oct. 2026.
     links:
     - type: Patent
       url: https://patents.google.com/patent/US12762629B2
-  - text: '**P. Zhao**, J. Xue, M. Zhang, and Z. Jia. "A method for modeling of electronic stability program (ESP) brake hydraulic systems in automobiles." Chinese Patent 103499453 B, granted Nov. 2015.'
+  - text: P. Zhao, J. Xue, M. Zhang, and Z. Jia. "A method for modeling of electronic stability program (ESP) brake hydraulic systems in automobiles." Chinese Patent 103499453 B, granted Nov. 2015.
     links:
     - type: Patent
       url: https://patents.google.com/patent/CN103499453B
-  - text: '**P. Zhao**, L. Wan, M. Zhang, and J. Xue. "Experiment platform for hardware-in-the-loop testing of electric power steering systems." Chinese Patent 203116978 U, granted Aug. 2013.'
+  - text: P. Zhao, L. Wan, M. Zhang, and J. Xue. "Experiment platform for hardware-in-the-loop testing of electric power steering systems." Chinese Patent 203116978 U, granted Aug. 2013.
     links:
     - type: Patent
       url: https://patents.google.com/patent/CN203116978U
