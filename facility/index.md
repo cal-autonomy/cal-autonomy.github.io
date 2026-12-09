@@ -21,6 +21,7 @@ CAL is equipped with:
 
 {% capture content %}
 
+{% include figure.html image="images/facility/flight-arena.jpg" caption="Indoor flight arena with OptiTrack motion capture" %}
 {% include figure.html image="images/facility/drone-platforms.jpg" caption="Drone platforms in CAL" %}
 {% include figure.html image="images/facility/2dof-platform.jpg" caption="2-DOF drone platform" %}
 {% include figure.html image="images/facility/vtol.jpg" caption="Custom-built VTOL UAV" %}
